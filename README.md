@@ -58,6 +58,32 @@ Create `EXPLANATION.md` (max 250 words) containing:
 - **Why does your fix solve it?**
 - **One realistic case / edge case your tests still don’t cover**
 
+## How to run tests locally
+
+```bash
+# Install dependencies
+npm install
+
+# Run tests
+npm test
+
+# Run tests once (without watch mode)
+npm run test:run
+```
+
+## How to build and run tests with Docker
+
+```bash
+# Build Docker image
+docker build -t ai-assignment .
+
+# Run tests in Docker
+docker run ai-assignment
+
+# Or build and run in one command
+docker build -t ai-assignment . && docker run ai-assignment
+```
+
 ## Submission
 
 - Submit a public GitHub repository URL containing your solution to the Google form link provided.
